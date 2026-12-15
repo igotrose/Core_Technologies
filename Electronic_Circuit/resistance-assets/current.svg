@@ -1,0 +1,362 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img"><title>欧姆定律</title><rect width="960" height="342" rx="14" fill="#f7f8f8"/><g transform="translate(-340 -438) scale(6.299212598425196)"><g style="fill:#000000; fill-opacity:1.0000;stroke:#000000; stroke-opacity:1.0000;
+stroke-linecap:round; stroke-linejoin:round;"
+ transform="translate(0 0) scale(1 1)">
+</g>
+<g style="fill:#FFFFC2; fill-opacity:1.0000; stroke:none;">
+<circle cx="63.5000" cy="96.5200" r="2.5400" />
+<path style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;fill:none"
+d="M 62.2300,96.2660
+64.7700,96.2660
+" />
+<path style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;fill:none"
+d="M 62.7380,96.7740
+62.2300,96.7740
+" />
+<path style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;fill:none"
+d="M 63.7540,96.7740
+63.2460,96.7740
+" />
+<path style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;fill:none"
+d="M 64.7700,96.7740
+64.2620,96.7740
+" />
+</g>
+<g style="fill:none;
+stroke:#840000; stroke-width:0.2540; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<circle cx="63.5000" cy="96.5200" r="2.5400" />
+</g>
+<g style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<text x="63.5000" y="95.2500"
+textLength="1.7756" font-size="1.6933" lengthAdjust="spacingAndGlyphs"
+text-anchor="middle" opacity="0" stroke-opacity="0">+</text>
+<g class="stroked-text"><desc>+</desc>
+<path d="M63.0161 94.7107
+L63.9838 94.7107
+" />
+<path d="M63.4999 95.1945
+L63.4999 94.2269
+" />
+</g><path d="M63.5000 93.9800
+L63.5000 91.4400
+" />
+<path d="M63.5000 99.0600
+L63.5000 101.6000
+" />
+</g>
+<g style="fill:none;
+stroke:#006464; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<text x="71.1102" y="95.2500"
+textLength="2.5013" font-size="1.6933" lengthAdjust="spacingAndGlyphs"
+text-anchor="middle" opacity="0" stroke-opacity="0">V1</text>
+<g class="stroked-text"><desc>V1</desc>
+<path d="M70.0821 93.9245
+L70.5054 95.1945
+" />
+<path d="M70.5054 95.1945
+L70.9288 93.9245
+" />
+<path d="M72.0174 95.1945
+L71.2917 95.1945
+" />
+<path d="M71.6545 95.1945
+L71.6545 93.9245
+" />
+<path d="M71.6545 93.9245
+L71.5336 94.1060
+" />
+<path d="M71.5336 94.1060
+L71.4126 94.2269
+" />
+<path d="M71.4126 94.2269
+L71.2917 94.2874
+" />
+</g><text x="71.1102" y="99.0600"
+textLength="2.5013" font-size="1.6933" lengthAdjust="spacingAndGlyphs"
+text-anchor="middle" opacity="0" stroke-opacity="0">5V</text>
+<g class="stroked-text"><desc>5V</desc>
+<path d="M70.8683 97.7345
+L70.2635 97.7345
+" />
+<path d="M70.2635 97.7345
+L70.2031 98.3393
+" />
+<path d="M70.2031 98.3393
+L70.2635 98.2788
+" />
+<path d="M70.2635 98.2788
+L70.3845 98.2183
+" />
+<path d="M70.3845 98.2183
+L70.6869 98.2183
+" />
+<path d="M70.6869 98.2183
+L70.8078 98.2788
+" />
+<path d="M70.8078 98.2788
+L70.8683 98.3393
+" />
+<path d="M70.8683 98.3393
+L70.9288 98.4602
+" />
+<path d="M70.9288 98.4602
+L70.9288 98.7626
+" />
+<path d="M70.9288 98.7626
+L70.8683 98.8836
+" />
+<path d="M70.8683 98.8836
+L70.8078 98.9441
+" />
+<path d="M70.8078 98.9441
+L70.6869 99.0045
+" />
+<path d="M70.6869 99.0045
+L70.3845 99.0045
+" />
+<path d="M70.3845 99.0045
+L70.2635 98.9441
+" />
+<path d="M70.2635 98.9441
+L70.2031 98.8836
+" />
+<path d="M71.2916 97.7345
+L71.7149 99.0045
+" />
+<path d="M71.7149 99.0045
+L72.1383 97.7345
+" />
+</g><path style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;fill:none"
+d="M 62.2300,115.5700
+63.5000,116.8400
+64.7700,115.5700
+Z" />
+</g>
+<g style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<path d="M63.5000 115.5700
+L63.5000 115.5700
+" />
+</g>
+<g style="fill:none;
+stroke:#006464; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<text x="63.5000" y="120.2690"
+textLength="1.4127" font-size="1.6933" lengthAdjust="spacingAndGlyphs"
+text-anchor="middle" opacity="0" stroke-opacity="0">0</text>
+<g class="stroked-text"><desc>0</desc>
+<path d="M63.4395 118.9435
+L63.5605 118.9435
+" />
+<path d="M63.5605 118.9435
+L63.6814 119.0040
+" />
+<path d="M63.6814 119.0040
+L63.7419 119.0645
+" />
+<path d="M63.7419 119.0645
+L63.8024 119.1854
+" />
+<path d="M63.8024 119.1854
+L63.8629 119.4273
+" />
+<path d="M63.8629 119.4273
+L63.8629 119.7297
+" />
+<path d="M63.8629 119.7297
+L63.8024 119.9716
+" />
+<path d="M63.8024 119.9716
+L63.7419 120.0926
+" />
+<path d="M63.7419 120.0926
+L63.6814 120.1531
+" />
+<path d="M63.6814 120.1531
+L63.5605 120.2135
+" />
+<path d="M63.5605 120.2135
+L63.4395 120.2135
+" />
+<path d="M63.4395 120.2135
+L63.3186 120.1531
+" />
+<path d="M63.3186 120.1531
+L63.2581 120.0926
+" />
+<path d="M63.2581 120.0926
+L63.1976 119.9716
+" />
+<path d="M63.1976 119.9716
+L63.1372 119.7297
+" />
+<path d="M63.1372 119.7297
+L63.1372 119.4273
+" />
+<path d="M63.1372 119.4273
+L63.1976 119.1854
+" />
+<path d="M63.1976 119.1854
+L63.2581 119.0645
+" />
+<path d="M63.2581 119.0645
+L63.3186 119.0040
+" />
+<path d="M63.3186 119.0040
+L63.4395 118.9435
+" />
+</g></g>
+<g style="fill:none;
+stroke:#840000; stroke-width:0.2540; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<rect x="98.044000" y="93.980000" width="2.032000" height="5.080000" rx="0.000000" />
+</g>
+<g style="fill:none;
+stroke:#840000; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<path d="M99.0600 93.9800
+L99.0600 92.7100
+" />
+<path d="M99.0600 99.0600
+L99.0600 100.3300
+" />
+</g>
+<g style="fill:none;
+stroke:#006464; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<text x="104.2209" y="95.2500"
+textLength="2.6827" font-size="1.6933" lengthAdjust="spacingAndGlyphs"
+text-anchor="middle" opacity="0" stroke-opacity="0">R1</text>
+<g class="stroked-text"><desc>R1</desc>
+<path d="M104.0092 95.1945
+L103.5859 94.5898
+" />
+<path d="M103.2835 95.1945
+L103.2835 93.9245
+" />
+<path d="M103.2835 93.9245
+L103.7673 93.9245
+" />
+<path d="M103.7673 93.9245
+L103.8883 93.9850
+" />
+<path d="M103.8883 93.9850
+L103.9488 94.0455
+" />
+<path d="M103.9488 94.0455
+L104.0092 94.1664
+" />
+<path d="M104.0092 94.1664
+L104.0092 94.3479
+" />
+<path d="M104.0092 94.3479
+L103.9488 94.4688
+" />
+<path d="M103.9488 94.4688
+L103.8883 94.5293
+" />
+<path d="M103.8883 94.5293
+L103.7673 94.5898
+" />
+<path d="M103.7673 94.5898
+L103.2835 94.5898
+" />
+<path d="M105.2188 95.1945
+L104.4931 95.1945
+" />
+<path d="M104.8559 95.1945
+L104.8559 93.9245
+" />
+<path d="M104.8559 93.9245
+L104.7350 94.1060
+" />
+<path d="M104.7350 94.1060
+L104.6140 94.2269
+" />
+<path d="M104.6140 94.2269
+L104.4931 94.2874
+" />
+</g><text x="104.1000" y="99.0600"
+textLength="2.4408" font-size="1.6933" lengthAdjust="spacingAndGlyphs"
+text-anchor="middle" opacity="0" stroke-opacity="0">1k</text>
+<g class="stroked-text"><desc>1k</desc>
+<path d="M103.9488 99.0045
+L103.2231 99.0045
+" />
+<path d="M103.5859 99.0045
+L103.5859 97.7345
+" />
+<path d="M103.5859 97.7345
+L103.4650 97.9160
+" />
+<path d="M103.4650 97.9160
+L103.3440 98.0369
+" />
+<path d="M103.3440 98.0369
+L103.2231 98.0974
+" />
+<path d="M104.4930 99.0045
+L104.4930 97.7345
+" />
+<path d="M104.6140 98.5207
+L104.9768 99.0045
+" />
+<path d="M104.9768 98.1579
+L104.4930 98.6417
+" />
+</g></g>
+<g style="fill:none;
+stroke:#009600; stroke-width:0.1524; stroke-opacity:1;
+stroke-linecap:round; stroke-linejoin:round;">
+<path d="M63.5000 114.3000
+L63.5000 115.5700
+" />
+<path d="M63.5000 101.6000
+L63.5000 114.3000
+" />
+<path d="M63.5000 114.3000
+L99.0600 114.3000
+" />
+<path d="M63.5000 91.4400
+L63.5000 78.7400
+" />
+<path d="M99.0600 100.3300
+L99.0600 114.3000
+" />
+<path d="M63.5000 78.7400
+L99.0600 78.7400
+" />
+<path d="M99.0600 78.7400
+L99.0600 92.7100
+" />
+</g>
+<g style="fill:#009600; fill-opacity:1.0000; stroke:none;">
+<circle cx="63.5000" cy="114.3000" r="0.4572" />
+</g>
+</g>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<path stroke="#d4dee1" d="M493 32V310"/>
+<text x="535" y="81" text-anchor="start" font-size="29" font-weight="600" fill="#142f42">欧姆定律</text>
+<text x="535" y="143" text-anchor="start" font-size="22" font-weight="normal" fill="#273c4b">两端电压   5 V − 0 V = 5 V</text>
+<text x="535" y="190" text-anchor="start" font-size="22" font-weight="normal" fill="#273c4b">电阻阻值   1 kΩ</text>
+<rect x="522" y="226" width="415" height="64" rx="8" fill="#dff0ee"/>
+<text x="540" y="267" text-anchor="start" font-size="24" font-weight="600" fill="#00675f">I = 5 V ÷ 1 kΩ = 5 mA</text>
+<path d="M130 58H211" stroke="#036cba" stroke-width="3"/><path d="M211 51l16 7-16 7z" fill="#036cba"/>
+<text x="175" y="41" text-anchor="middle" font-size="19" font-weight="600" fill="#036cba">5 mA</text>
+<text x="302" y="65" text-anchor="start" font-size="20" font-weight="normal" fill="#273c4b">A   5 V</text>
+<text x="302" y="288" text-anchor="start" font-size="20" font-weight="normal" fill="#273c4b">B   0 V</text>
+</g></svg>

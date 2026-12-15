@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 292" width="960" height="292" role="img" aria-labelledby="title desc">
+<title id="title">1 kΩ 电阻的四环与五环读法</title>
+<desc id="desc">四环棕黑红金，十乘一百，误差百分之五。五环棕黑黑棕棕，一百乘十，误差百分之一。</desc>
+<rect width="960" height="292" rx="14" fill="#f7f8f8"/>
+<path d="M24 146H936" stroke="#d9dfe4"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#1b3445" text-anchor="middle">
+<g transform="translate(0 56)">
+<text x="60" y="7" font-size="22" font-weight="600">四环</text>
+<path d="M108 0H676" stroke="#8796a0" stroke-width="7"/>
+<rect x="165" y="-26" width="452" height="52" rx="19" fill="#f1d8ab" stroke="#bfa579" stroke-width="1.5"/>
+<text x="809" y="-4" fill="#4e6170">10 × 100 Ω</text>
+<text x="809" y="33" font-size="27" font-weight="600" fill="#00675f">1 kΩ ±5%</text>
+<rect x="212" y="-26" width="20" height="52" fill="#8a431f"/>
+<path d="M222 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="222" y="67">棕 1</text>
+<rect x="288" y="-26" width="20" height="52" fill="#191d22"/>
+<path d="M298 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="298" y="67">黑 0</text>
+<rect x="400" y="-26" width="20" height="52" fill="#dc3030"/>
+<path d="M410 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="410" y="67">红 ×100</text>
+<rect x="544" y="-26" width="20" height="52" fill="#c89b23"/>
+<path d="M554 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="554" y="67">金 ±5%</text>
+</g>
+<g transform="translate(0 202)">
+<text x="60" y="7" font-size="22" font-weight="600">五环</text>
+<path d="M108 0H676" stroke="#8796a0" stroke-width="7"/>
+<rect x="165" y="-26" width="452" height="52" rx="19" fill="#f1d8ab" stroke="#bfa579" stroke-width="1.5"/>
+<text x="809" y="-4" fill="#4e6170">100 × 10 Ω</text>
+<text x="809" y="33" font-size="27" font-weight="600" fill="#00675f">1 kΩ ±1%</text>
+<rect x="212" y="-26" width="20" height="52" fill="#8a431f"/>
+<path d="M222 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="222" y="67">棕 1</text>
+<rect x="288" y="-26" width="20" height="52" fill="#191d22"/>
+<path d="M298 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="298" y="67">黑 0</text>
+<rect x="364" y="-26" width="20" height="52" fill="#191d22"/>
+<path d="M374 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="374" y="67">黑 0</text>
+<rect x="440" y="-26" width="20" height="52" fill="#8a431f"/>
+<path d="M450 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="450" y="67">棕 ×10</text>
+<rect x="544" y="-26" width="20" height="52" fill="#8a431f"/>
+<path d="M554 30v13" stroke="#819098" stroke-width="1.5"/>
+<text x="554" y="67">棕 ±1%</text>
+</g>
+</g></svg>

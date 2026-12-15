@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewBox="0 0 960 242" role="img">
+<title>原理图上的 R1 和 1k 及常见贴片电阻标记</title>
+<rect width="960" height="242" fill="#f7f8f8" rx="14"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#1b3445" font-size="20" text-anchor="middle">
+<path d="M260 26V216" stroke="#d4dee1"/>
+<text x="130" y="42">原理图符号</text>
+<text x="614" y="42">贴片电阻字码</text>
+<path d="M42 117H88M172 117H218" stroke="#008800" stroke-width="3"/>
+<rect x="88" y="101" width="84" height="32" fill="none" stroke="#840000" stroke-width="3"/>
+<text x="130" y="88" fill="#006464">R1</text>
+<text x="130" y="161" fill="#006464">1k</text>
+<text x="130" y="205" fill="#00675f" font-weight="bold">1 kΩ</text>
+<g transform="translate(352,117)"><rect x="-67" y="-36" width="134" height="72" rx="5" fill="#bdc5cb" stroke="#96a5ad"/>
+<rect x="-49" y="-36" width="98" height="72" rx="2" fill="#252b30"/>
+<text y="10" fill="#ffffff" font-family="Menlo, monospace" font-size="30">102</text>
+<text y="88" fill="#00675f" font-weight="bold">1 kΩ</text></g>
+<g transform="translate(524,117)"><rect x="-67" y="-36" width="134" height="72" rx="5" fill="#bdc5cb" stroke="#96a5ad"/>
+<rect x="-49" y="-36" width="98" height="72" rx="2" fill="#252b30"/>
+<text y="10" fill="#ffffff" font-family="Menlo, monospace" font-size="30">1001</text>
+<text y="88" fill="#00675f" font-weight="bold">1 kΩ</text></g>
+<g transform="translate(696,117)"><rect x="-67" y="-36" width="134" height="72" rx="5" fill="#bdc5cb" stroke="#96a5ad"/>
+<rect x="-49" y="-36" width="98" height="72" rx="2" fill="#252b30"/>
+<text y="10" fill="#ffffff" font-family="Menlo, monospace" font-size="30">330</text>
+<text y="88" fill="#00675f" font-weight="bold">33 Ω</text></g>
+<g transform="translate(868,117)"><rect x="-67" y="-36" width="134" height="72" rx="5" fill="#bdc5cb" stroke="#96a5ad"/>
+<rect x="-49" y="-36" width="98" height="72" rx="2" fill="#252b30"/>
+<text y="10" fill="#ffffff" font-family="Menlo, monospace" font-size="30">331</text>
+<text y="88" fill="#00675f" font-weight="bold">330 Ω</text></g>
+</g></svg>
