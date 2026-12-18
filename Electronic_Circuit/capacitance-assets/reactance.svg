@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img"><title>容抗随频率变化</title>
+<rect width="1000" height="370" rx="15" fill="#f7f9fa"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">正弦交流电流经过电容支路</text>
+<text x="514" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">100 nF 理想电容的容抗</text>
+<path d="M485 28V282" fill="none" stroke="#dae4e9" stroke-width="1.5"/>
+<path d="M101 142V98H322 M101 216V258H322" fill="none" stroke="#22665b" stroke-width="3"/>
+<circle cx="101" cy="179" r="37" stroke="#153247" stroke-width="3" fill="none"/>
+<path d="M80 179q10 -28 21 0t21 0" fill="none" stroke="#1166b6" stroke-width="3"/>
+<path d="M322 98V172.0 M322 184.0V258" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M298 172.0h48 M298 184.0h48" fill="none" stroke="#153247" stroke-width="4"/>
+<text x="358" y="185.0" fill="#153247" font-size="19" font-weight="400" text-anchor="start">100 nF</text>
+<path d="M322 258h-17h34 M311 265h22 M317 272h10" fill="none" stroke="#22665b" stroke-width="2.8"/>
+<text x="200" y="186" fill="#1166b6" font-size="18" font-weight="400" text-anchor="middle">1 V 有效值</text>
+<text x="204" y="83" fill="#153247" font-size="18" font-weight="400" text-anchor="middle">频率 f 可变</text>
+<text x="593" y="103" fill="#153247" font-size="18" font-weight="400" text-anchor="end">100 Hz</text>
+<rect x="610" y="86" width="240" height="21" fill="#1166b6" rx="1"/>
+<text x="863" y="103" fill="#153247" font-size="18" font-weight="400" text-anchor="start">15.9 kΩ</text>
+<text x="593" y="171" fill="#153247" font-size="18" font-weight="400" text-anchor="end">1 kHz</text>
+<rect x="610" y="154" width="24" height="21" fill="#1166b6" rx="1"/>
+<text x="647" y="171" fill="#153247" font-size="18" font-weight="400" text-anchor="start">1.59 kΩ</text>
+<text x="593" y="239" fill="#153247" font-size="18" font-weight="400" text-anchor="end">10 kHz</text>
+<rect x="610" y="222" width="2.4" height="21" fill="#1166b6" rx="1"/>
+<text x="625.4" y="239" fill="#153247" font-size="18" font-weight="400" text-anchor="start">159 Ω</text>
+<rect x="26" y="304" width="948" height="48" fill="#e2f1ee" rx="8"/>
+<text x="500" y="336" fill="#007969" font-size="21" font-weight="600" text-anchor="middle">Xc = 1 / (2πfC)     ·     频率升高 10 倍，容抗变为原来的 1/10。</text>
+</g></svg>

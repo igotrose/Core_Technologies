@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img"><title>储存电荷和能量</title>
+<rect width="1000" height="370" rx="15" fill="#f7f9fa"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">电容充电后的稳态</text>
+<text x="514" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">保持 5 V 时，增大容量</text>
+<path d="M485 28V282" fill="none" stroke="#dae4e9" stroke-width="1.5"/>
+<path d="M90 124V94H305" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M90 218V253H305" fill="none" stroke="#22665b" stroke-width="3"/>
+<circle cx="90" cy="171" r="47" stroke="#153247" stroke-width="3" fill="none"/>
+<text x="90" y="164" fill="#153247" font-size="23" font-weight="400" text-anchor="middle">+</text>
+<text x="90" y="200" fill="#153247" font-size="24" font-weight="400" text-anchor="middle">−</text>
+<text x="169" y="179" fill="#1166b6" font-size="21" font-weight="400" text-anchor="middle">5 V</text>
+<path d="M305 94V154 M305 191V253" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M247 154H363 M247 191H363" fill="none" stroke="#153247" stroke-width="5"/>
+<text x="305" y="142" fill="#bd501e" font-size="19" font-weight="400" text-anchor="middle">+   +   +   +</text>
+<text x="305" y="218" fill="#1166b6" font-size="19" font-weight="400" text-anchor="middle">−   −   −   −</text>
+<text x="373" y="180" fill="#153247" font-size="18" font-weight="400" text-anchor="start">100 µF</text>
+<text x="305" y="181" fill="#506879" font-size="17" font-weight="400" text-anchor="middle">电场</text>
+<text x="516" y="102" fill="#153247" font-size="19" font-weight="400" text-anchor="start">100 µF</text>
+<rect x="516" y="114" width="155" height="24" fill="#1166b6" rx="4"/>
+<text x="681" y="133" fill="#153247" font-size="18" font-weight="400" text-anchor="start">1.25 mJ</text>
+<text x="516" y="188" fill="#153247" font-size="19" font-weight="400" text-anchor="start">200 µF</text>
+<rect x="516" y="200" width="310" height="24" fill="#007969" rx="4"/>
+<text x="836" y="219" fill="#153247" font-size="18" font-weight="400" text-anchor="start">2.50 mJ</text>
+<text x="516" y="271" fill="#506879" font-size="19" font-weight="400" text-anchor="start">容量加倍，储能加倍。</text>
+<rect x="26" y="304" width="948" height="48" fill="#e2f1ee" rx="8"/>
+<text x="500" y="336" fill="#007969" font-size="21" font-weight="600" text-anchor="middle">100 µF 充到 5 V   ·   Q = CV = 500 µC   ·   E = ½CV² = 1.25 mJ</text>
+</g></svg>

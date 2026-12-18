@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img"><title>一阶 RC 低通滤波器</title>
+<rect width="1000" height="370" rx="15" fill="#f7f9fa"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">串联电阻，输出取电容两端</text>
+<text x="514" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">输出幅度 / 输入幅度</text>
+<path d="M485 28V282" fill="none" stroke="#dae4e9" stroke-width="1.5"/>
+<path d="M90 132H153.5 M215.5 132H279" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M153.5 121h62v22h-62z" fill="none" stroke="#153247" stroke-width="3"/>
+<text x="184.5" y="98" fill="#153247" font-size="19" font-weight="400" text-anchor="middle">1 kΩ</text>
+<circle cx="90" cy="132" r="5" fill="#22665b"/>
+<text x="76" y="139" fill="#1166b6" font-size="19" font-weight="600" text-anchor="end">Vin</text>
+<path d="M279 132H375" fill="none" stroke="#22665b" stroke-width="3"/>
+<circle cx="279" cy="132" r="5" fill="#22665b"/>
+<circle cx="375" cy="132" r="5" fill="#22665b"/>
+<text x="386" y="139" fill="#007969" font-size="19" font-weight="600" text-anchor="start">Vout</text>
+<path d="M279 132V186.0 M279 198.0V252" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M255 186.0h48 M255 198.0h48" fill="none" stroke="#153247" stroke-width="4"/>
+<text x="315" y="199.0" fill="#153247" font-size="19" font-weight="400" text-anchor="start">100 nF</text>
+<path d="M279 252h-17h34 M268 259h22 M274 266h10" fill="none" stroke="#22665b" stroke-width="2.8"/>
+<path d="M576 244H936" fill="none" stroke="#dae4e9" stroke-width="1.3"/>
+<text x="565" y="250" fill="#506879" font-size="16" font-weight="400" text-anchor="end">0</text>
+<path d="M576 129.4498H936" fill="none" stroke="#dae4e9" stroke-width="1.3"/>
+<text x="565" y="135.4498" fill="#506879" font-size="16" font-weight="400" text-anchor="end">0.707</text>
+<path d="M576 82H936" fill="none" stroke="#dae4e9" stroke-width="1.3"/>
+<text x="565" y="88" fill="#506879" font-size="16" font-weight="400" text-anchor="end">1</text>
+<path d="M576 244V82" fill="none" stroke="#dae4e9" stroke-width="1.2"/>
+<text x="576" y="268" fill="#506879" font-size="16" font-weight="400" text-anchor="middle">15.9</text>
+<path d="M666 244V82" fill="none" stroke="#dae4e9" stroke-width="1.2"/>
+<text x="666" y="268" fill="#506879" font-size="16" font-weight="400" text-anchor="middle">159</text>
+<path d="M756 244V82" fill="none" stroke="#dae4e9" stroke-width="1.2"/>
+<text x="756" y="268" fill="#506879" font-size="16" font-weight="400" text-anchor="middle">1.59k</text>
+<path d="M846 244V82" fill="none" stroke="#dae4e9" stroke-width="1.2"/>
+<text x="846" y="268" fill="#506879" font-size="16" font-weight="400" text-anchor="middle">15.9k</text>
+<path d="M936 244V82" fill="none" stroke="#dae4e9" stroke-width="1.2"/>
+<text x="936" y="268" fill="#506879" font-size="16" font-weight="400" text-anchor="middle">159k</text>
+<path d="M576 82V244H936" fill="none" stroke="#506879" stroke-width="1.7"/>
+<text x="962" y="43" fill="#506879" font-size="16" font-weight="400" text-anchor="end">频率（Hz）</text>
+<path d="M576.00 82.01 L577.64 82.01 L579.27 82.01 L580.91 82.01 L582.55 82.01 L584.18 82.01 L585.82 82.01 L587.45 82.01 L589.09 82.02 L590.73 82.02 L592.36 82.02 L594.00 82.02 L595.64 82.02 L597.27 82.02 L598.91 82.03 L600.55 82.03 L602.18 82.03 L603.82 82.03 L605.45 82.04 L607.09 82.04 L608.73 82.04 L610.36 82.05 L612.00 82.05 L613.64 82.06 L615.27 82.06 L616.91 82.07 L618.55 82.07 L620.18 82.08 L621.82 82.08 L623.45 82.09 L625.09 82.10 L626.73 82.11 L628.36 82.12 L630.00 82.13 L631.64 82.14 L633.27 82.15 L634.91 82.16 L636.55 82.18 L638.18 82.19 L639.82 82.21 L641.45 82.23 L643.09 82.25 L644.73 82.27 L646.36 82.30 L648.00 82.32 L649.64 82.35 L651.27 82.38 L652.91 82.41 L654.55 82.45 L656.18 82.49 L657.82 82.53 L659.45 82.58 L661.09 82.63 L662.73 82.68 L664.36 82.74 L666.00 82.80 L667.64 82.87 L669.27 82.95 L670.91 83.03 L672.55 83.12 L674.18 83.22 L675.82 83.32 L677.45 83.44 L679.09 83.56 L680.73 83.69 L682.36 83.84 L684.00 84.00 L685.64 84.17 L687.27 84.35 L688.91 84.55 L690.55 84.77 L692.18 85.01 L693.82 85.26 L695.45 85.54 L697.09 85.83 L698.73 86.16 L700.36 86.51 L702.00 86.88 L703.64 87.29 L705.27 87.72 L706.91 88.20 L708.55 88.70 L710.18 89.25 L711.82 89.84 L713.45 90.47 L715.09 91.15 L716.73 91.88 L718.36 92.65 L720.00 93.49 L721.64 94.38 L723.27 95.33 L724.91 96.35 L726.55 97.42 L728.18 98.57 L729.82 99.79 L731.45 101.08 L733.09 102.44 L734.73 103.88 L736.36 105.40 L738.00 106.99 L739.64 108.66 L741.27 110.42 L742.91 112.24 L744.55 114.15 L746.18 116.13 L747.82 118.19 L749.45 120.31 L751.09 122.50 L752.73 124.76 L754.36 127.08 L756.00 129.45 L757.64 131.87 L759.27 134.34 L760.91 136.84 L762.55 139.38 L764.18 141.95 L765.82 144.53 L767.45 147.13 L769.09 149.74 L770.73 152.35 L772.36 154.96 L774.00 157.55 L775.64 160.13 L777.27 162.69 L778.91 165.23 L780.55 167.73 L782.18 170.19 L783.82 172.62 L785.45 175.01 L787.09 177.35 L788.73 179.64 L790.36 181.89 L792.00 184.08 L793.64 186.22 L795.27 188.30 L796.91 190.33 L798.55 192.30 L800.18 194.22 L801.82 196.08 L803.45 197.88 L805.09 199.63 L806.73 201.32 L808.36 202.95 L810.00 204.53 L811.64 206.06 L813.27 207.54 L814.91 208.96 L816.55 210.33 L818.18 211.66 L819.82 212.93 L821.45 214.16 L823.09 215.35 L824.73 216.49 L826.36 217.59 L828.00 218.64 L829.64 219.66 L831.27 220.63 L832.91 221.57 L834.55 222.48 L836.18 223.34 L837.82 224.18 L839.45 224.98 L841.09 225.75 L842.73 226.49 L844.36 227.20 L846.00 227.88 L847.64 228.54 L849.27 229.16 L850.91 229.77 L852.55 230.35 L854.18 230.90 L855.82 231.44 L857.45 231.95 L859.09 232.44 L860.73 232.91 L862.36 233.36 L864.00 233.80 L865.64 234.22 L867.27 234.62 L868.91 235.00 L870.55 235.37 L872.18 235.72 L873.82 236.06 L875.45 236.38 L877.09 236.70 L878.73 236.99 L880.36 237.28 L882.00 237.56 L883.64 237.82 L885.27 238.07 L886.91 238.32 L888.55 238.55 L890.18 238.77 L891.82 238.99 L893.45 239.19 L895.09 239.39 L896.73 239.58 L898.36 239.76 L900.00 239.93 L901.64 240.10 L903.27 240.26 L904.91 240.41 L906.55 240.56 L908.18 240.70 L909.82 240.84 L911.45 240.96 L913.09 241.09 L914.73 241.21 L916.36 241.32 L918.00 241.43 L919.64 241.54 L921.27 241.64 L922.91 241.74 L924.55 241.83 L926.18 241.92 L927.82 242.00 L929.45 242.08 L931.09 242.16 L932.73 242.24 L934.36 242.31 L936.00 242.38" fill="none" stroke="#007969" stroke-width="3.5"/>
+<circle cx="756" cy="129.4487014477793" r="5" fill="#bd501e"/>
+<path d="M576 129.4487014477793H756V244" fill="none" stroke="#bd501e" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="813" y="103" fill="#bd501e" font-size="18" font-weight="400" text-anchor="middle">−3 dB</text>
+<text x="157" y="213" fill="#007969" font-size="20" font-weight="400" text-anchor="middle">高频衰减</text>
+<rect x="26" y="304" width="948" height="48" fill="#e2f1ee" rx="8"/>
+<text x="500" y="336" fill="#007969" font-size="21" font-weight="600" text-anchor="middle">截止频率约 1.59 kHz     ·     159 Hz 保留约 99.5%，15.9 kHz 保留约 10%。</text>
+</g></svg>

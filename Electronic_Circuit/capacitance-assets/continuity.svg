@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img"><title>电压阶跃时电容两端电位可以一起改变</title>
+<rect width="1000" height="370" rx="15" fill="#f7f9fa"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">A 突然从 0 V 升到 3.3 V</text>
+<text x="514" y="44" fill="#153247" font-size="23" font-weight="600" text-anchor="start">同一时刻的三个电压</text>
+<path d="M485 28V282" fill="none" stroke="#dae4e9" stroke-width="1.5"/>
+<path d="M90 132H178.5 M190.5 132H279" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M178.5 110v44 M190.5 110v44" fill="none" stroke="#153247" stroke-width="4"/>
+<text x="184.5" y="98" fill="#153247" font-size="19" font-weight="400" text-anchor="middle">10 µF</text>
+<circle cx="90" cy="132" r="5" fill="#22665b"/>
+<text x="76" y="139" fill="#1166b6" font-size="19" font-weight="600" text-anchor="end">A</text>
+<path d="M279 132H375" fill="none" stroke="#22665b" stroke-width="3"/>
+<circle cx="279" cy="132" r="5" fill="#22665b"/>
+<circle cx="375" cy="132" r="5" fill="#22665b"/>
+<text x="386" y="139" fill="#007969" font-size="19" font-weight="600" text-anchor="start">B</text>
+<path d="M279 132V164.0 M279 220.0V252" fill="none" stroke="#22665b" stroke-width="3"/>
+<path d="M268 164.0h22v56h-22z" fill="none" stroke="#153247" stroke-width="3"/>
+<text x="315" y="199.0" fill="#153247" font-size="19" font-weight="400" text-anchor="start">10 kΩ</text>
+<path d="M279 252h-17h34 M268 259h22 M274 266h10" fill="none" stroke="#22665b" stroke-width="2.8"/>
+<text x="149" y="202" fill="#007969" font-size="19" font-weight="400" text-anchor="middle">Uᴄ = VA − VB</text>
+<text x="146" y="236" fill="#506879" font-size="17" font-weight="400" text-anchor="middle">B 经电阻接地</text>
+<text x="568" y="96" fill="#153247" font-size="19" font-weight="600" text-anchor="middle">时刻</text>
+<text x="683" y="96" fill="#1166b6" font-size="19" font-weight="600" text-anchor="middle">A 对地</text>
+<text x="794" y="96" fill="#007969" font-size="19" font-weight="600" text-anchor="middle">B 对地</text>
+<text x="908" y="96" fill="#bd501e" font-size="19" font-weight="600" text-anchor="middle">A − B</text>
+<text x="568" y="149" fill="#153247" font-size="19" font-weight="400" text-anchor="middle">跳变前</text>
+<text x="683" y="149" fill="#1166b6" font-size="19" font-weight="400" text-anchor="middle">0 V</text>
+<text x="794" y="149" fill="#007969" font-size="19" font-weight="400" text-anchor="middle">0 V</text>
+<text x="908" y="149" fill="#bd501e" font-size="19" font-weight="400" text-anchor="middle">0 V</text>
+<rect x="507" y="171" width="458" height="44" fill="#dcecfb" rx="8"/>
+<text x="568" y="202" fill="#153247" font-size="19" font-weight="600" text-anchor="middle">刚跳变</text>
+<text x="683" y="202" fill="#1166b6" font-size="19" font-weight="600" text-anchor="middle">3.3 V</text>
+<text x="794" y="202" fill="#007969" font-size="19" font-weight="600" text-anchor="middle">3.3 V</text>
+<text x="908" y="202" fill="#bd501e" font-size="19" font-weight="600" text-anchor="middle">0 V</text>
+<text x="568" y="255" fill="#153247" font-size="19" font-weight="400" text-anchor="middle">稳定后</text>
+<text x="683" y="255" fill="#1166b6" font-size="19" font-weight="400" text-anchor="middle">3.3 V</text>
+<text x="794" y="255" fill="#007969" font-size="19" font-weight="400" text-anchor="middle">0 V</text>
+<text x="908" y="255" fill="#bd501e" font-size="19" font-weight="400" text-anchor="middle">3.3 V</text>
+<rect x="26" y="304" width="948" height="48" fill="#e2f1ee" rx="8"/>
+<text x="500" y="336" fill="#007969" font-size="21" font-weight="600" text-anchor="middle">刚跳变时，A 和 B 一起升高了 3.3 V，两端电压差仍为 0 V。</text>
+</g></svg>
